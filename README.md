@@ -15,8 +15,11 @@ Source articles by Jonathan Garcia for DEV Community, with LinkedIn share copy.
 | Article | Plan | DEV | LinkedIn |
 |---|---|---|---|
 | TiktokStreakSaver | planned | pending | pending |
-| Root modules trilogy | planned | pending | pending |
+| AllowBatterySaverWhileCharging | planned | pending | pending |
+| NoBackgroundMobileData | planned | pending | pending |
+| SilentNotificationUnlock | planned | pending | pending |
 | AA_keyboard_unlock | planned | pending | pending |
-| OneTap-Habits + MCP | planned | pending | pending |
 | SortMyMix | planned | pending | pending |
-| MAUI libraries | planned | pending | pending |
+| MAUI-FlipView | planned | pending | pending |
+| MauiPdfJSViewer | planned | pending | pending |
+| StatelessForMAUI | planned | pending | pending |
