@@ -22,4 +22,3 @@ Source articles by Jonathan Garcia for DEV Community, with LinkedIn share copy.
 | SortMyMix | planned | pending | pending |
 | MAUI-FlipView | planned | pending | pending |
 | MauiPdfJSViewer | planned | pending | pending |
-| StatelessForMAUI | planned | pending | pending |
